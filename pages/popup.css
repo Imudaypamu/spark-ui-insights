@@ -1,0 +1,20 @@
+body { width: 380px; }
+.popup { padding: 12px; }
+.top { display: flex; gap: 10px; align-items: center; }
+.top .logo { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, #e25a1c, #f2a600); display: grid; place-items: center; color: #fff; font-size: 18px; }
+.top h1 { font-size: 15px; }
+.target { margin-top: 10px; padding: 10px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); }
+.target .u { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); overflow-wrap: anywhere; }
+.go { width: 100%; margin-top: 10px; padding: 9px; font-size: 13px; }
+.msg { margin-top: 10px; padding: 10px; border-radius: 8px; font-size: 12.5px; }
+.msg.err { background: rgba(220, 60, 61, .08); color: var(--critical-ink); }
+.apps { max-height: 220px; overflow: auto; display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.apps button { text-align: left; }
+.hist { display: flex; flex-direction: column; gap: 4px; }
+.hist .h { display: flex; gap: 8px; align-items: center; padding: 7px 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+.hist .h:hover { border-color: var(--accent); }
+.hist .t { flex: 1; min-width: 0; }
+.hist .t b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.score { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 30px; text-align: center; border-radius: 6px; padding: 2px 4px; color: #fff; }
+.section-title { margin: 14px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); font-weight: 700; }
+.foot { margin-top: 12px; display: flex; justify-content: space-between; }
