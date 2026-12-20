@@ -2,6 +2,8 @@
 
 > One click on any Spark UI and you get the problems, the evidence and the settings to change.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/spark-ui-insights](https://github.com/Imudaypamu/spark-ui-insights)
+
 **Spark UI Insights** is a Microsoft Edge and Google Chrome extension for PySpark and Spark developers. Open a Spark application in the Spark UI, Spark History Server, YARN ResourceManager proxy or EMR / Dataproc / Kubernetes UI, then click the toolbar button. The extension reads the Spark REST API from the page you are already on and opens a dashboard. It tells you why the job is slow and what to change.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![Read only](https://img.shields.io/badge/Spark%20API-read%20only-00b894)
@@ -104,5 +106,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/spark-ui-insights](https://github.com/Imudaypamu/spark-ui-insights)
 <!-- common:end -->
